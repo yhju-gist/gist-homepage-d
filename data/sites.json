@@ -1,7 +1,7 @@
 {
  "$description": "학과·연구소·센터 홈페이지 최근 글(제목·날짜·주소). scripts/sites_fetch.py 가 gist.yml 작업으로 1시간마다 갱신.",
- "checked": "2026-11-29T17:42+09:00",
- "tried": "2026-11-30T09:07+09:00",
+ "checked": "2026-11-30T17:10+09:00",
+ "tried": "2026-11-30T17:10+09:00",
  "sites": [
   {
    "id": "ai",
@@ -11,6 +11,11 @@
    "h": "https://ai.gist.ac.kr/",
    "ok": true,
    "items": [
+    {
+     "t": "[안창욱 교수] GIST 안창욱 교수 연구팀, AI로 래퍼 김하온 랩 스타일 구현... SNS 영상 누적 조회 수 700만 회",
+     "d": "2026-11-30",
+     "u": "https://ai.gist.ac.kr/prog/bbsArticle/BBSMSTR_000000011743/B000000105842Bl9hP6i/view.do"
+    },
     {
      "t": "[송은선 교수 / 강우진 교수] “입안에 넣는 보청기, 어떤 재료가 좋을까?” GIST, 치과 보철재료별 소리 전달 특성 규명",
      "d": "2026-11-24",
@@ -30,14 +35,9 @@
      "t": "[박건혁 교수 / 김동현 학생 / 임충만 학생] “손끝을 데우지 않아도 뜨거운 철판처럼 느낀다” GIST, 가상 물체의 온도·질감 함께 구현하는 촉각 기술 개발",
      "d": "2026-10-26",
      "u": "https://ai.gist.ac.kr/prog/bbsArticle/BBSMSTR_000000011743/B000000104064Cd0cH2y/view.do"
-    },
-    {
-     "t": "[김승준 교수 / 김광빈 학생] “자율주행차가 보행자를 놓친다면?” GIST, AI의 시각 인식 오류 유도하는 새 기술 개발 취약점 진단 정밀도 높여",
-     "d": "2026-10-26",
-     "u": "https://ai.gist.ac.kr/prog/bbsArticle/BBSMSTR_000000011743/B000000104063Or9tS6z/view.do"
     }
    ],
-   "latest": "2026-11-24",
+   "latest": "2026-11-30",
    "found": 5
   },
   {
@@ -246,6 +246,11 @@
    "ok": true,
    "items": [
     {
+     "t": "제9회 Gwangju Combinatorics Seminar - 최정옥 교수 (GIST)",
+     "d": "2026-11-30",
+     "u": "https://math.gist.ac.kr/prog/bbsArticle/BBSMSTR_000000012431/view.do?nttId=B000000105854Rt1oM5b"
+    },
+    {
      "t": "제8회 Gwangju Combinatorics Seminar - 김상욱 교수 (전남대학교)",
      "d": "2026-11-19",
      "u": "https://math.gist.ac.kr/prog/bbsArticle/BBSMSTR_000000012431/view.do?nttId=B000000105080Zm8mQ1d"
@@ -261,17 +266,12 @@
      "u": "https://math.gist.ac.kr/prog/bbsArticle/BBSMSTR_000000012431/view.do?nttId=B000000104133Sj0zX3f"
     },
     {
-     "t": "2026년 수학주간 행사 안내",
-     "d": "2026-10-20",
-     "u": "https://math.gist.ac.kr/prog/bbsArticle/BBSMSTR_000000012431/view.do?nttId=B000000103824Gm3lH9p"
-    },
-    {
      "t": "2024 수리과학포럼 (2024.09.06. Fri)",
      "d": "",
      "u": "https://math.gist.ac.kr/prog/bbsArticle/BBSMSTR_000000012433/view.do?nttId=B000000091064Bo1jQ3k"
     }
    ],
-   "latest": "2026-11-19",
+   "latest": "2026-11-30",
    "found": 5
   },
   {

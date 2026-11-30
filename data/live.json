@@ -117,6 +117,16 @@
  ],
  "en_news": [
   {
+   "t": "\"Letting lithium through while blocking magnesium\" GIST and Keimyung University develop membrane to selectively extract lithium from brine",
+   "d": "2026.11.30.",
+   "u": "https://www.gist.ac.kr/en/html/sub06/060202.html?mode=V&no=224871"
+  },
+  {
+   "t": "GIST Professor Chang Wook Ahn's research team recreates rapper Haon Kim's rap style with AI, surpassing 7 million cumulative SNS video views",
+   "d": "2026.11.30.",
+   "u": "https://www.gist.ac.kr/en/html/sub06/060202.html?mode=V&no=224870"
+  },
+  {
    "t": "\"Which material works best for an intraoral hearing aid?\" GIST identifies sound transmission characteristics of dental prosthetic materials",
    "d": "2026.11.26.",
    "u": "https://www.gist.ac.kr/en/html/sub06/060202.html?mode=V&no=224846"
@@ -135,20 +145,10 @@
    "t": "“Ultra-precise reconstruction of light information using a single sensor” Joint research team from GIST, DGIST, and Kyungpook National University develops multidimensional spectral input and reconstruction technology",
    "d": "2026.11.05.",
    "u": "https://www.gist.ac.kr/en/html/sub06/060202.html?mode=V&no=224592"
-  },
-  {
-   "t": "“Unlocking the practical use of quantum computers through materials and processes” GIST, Korea University, UC Berkeley, and others propose development path for key components of superconducting quantum computers",
-   "d": "2026.11.05.",
-   "u": "https://www.gist.ac.kr/en/html/sub06/060202.html?mode=V&no=224591"
-  },
-  {
-   "t": "“Why does pain persist even after the initial nerve injury has healed?” GIST researchers identify a protein that fuels chronic pain",
-   "d": "2026.11.04.",
-   "u": "https://www.gist.ac.kr/en/html/sub06/060202.html?mode=V&no=224578"
   }
  ],
- "checked": "2026-11-28T03:55+09:00",
- "tried": "2026-11-30T09:06+09:00",
+ "checked": "2026-11-30T17:10+09:00",
+ "tried": "2026-11-30T17:10+09:00",
  "ok": {
   "notices": true,
   "events": true,
