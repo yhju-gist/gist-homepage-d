@@ -1,7 +1,7 @@
 {
  "$description": "학과·연구소·센터 홈페이지 최근 글(제목·날짜·주소). scripts/sites_fetch.py 가 gist.yml 작업으로 1시간마다 갱신.",
- "checked": "2026-11-30T17:10+09:00",
- "tried": "2026-12-01T06:26+09:00",
+ "checked": "2026-12-01T19:50+09:00",
+ "tried": "2026-12-01T19:50+09:00",
  "sites": [
   {
    "id": "ai",
@@ -357,6 +357,16 @@
    "ok": true,
    "items": [
     {
+     "t": "이문규 박사 세미나 안내 (12.18.금 16:00, 삼성환경동 ACE109호) / Seminar by Dr. Mungyu Lee (Dec 18, 4 PM)",
+     "d": "2026-12-01",
+     "u": "https://env1.gist.ac.kr/prog/bbsArticle/BBSMSTR_000000000400/B000000106002Iq1fS8e/view.do"
+    },
+    {
+     "t": "[박영준 교수] “리튬은 통과시키고, 마그네슘은 막는다” GIST-계명대, 염수 속 리튬 골라내는 분리막 개발",
+     "d": "2026-12-01",
+     "u": "https://env1.gist.ac.kr/prog/bbsArticle/BBSMSTR_000000000401/B000000105991Fy7cE8g/view.do"
+    },
+    {
      "t": "[주종훈교수] GIST-POSTECH-KIER, 공정 교체 없이 차세대 연료전지 성능·수명 다 잡았다",
      "d": "2026-11-03",
      "u": "https://env1.gist.ac.kr/prog/bbsArticle/BBSMSTR_000000000401/B000000104211Wy3cT9s/view.do"
@@ -370,19 +380,9 @@
      "t": "GIST 환경·에너지공학과, ‘AI+X‘ 융합인재 5인 국내·외 대학 교수로 잇따라 임용",
      "d": "2026-10-15",
      "u": "https://env1.gist.ac.kr/prog/bbsArticle/BBSMSTR_000000000401/B000000103727Jc5nZ4v/view.do"
-    },
-    {
-     "t": "[주종훈 교수] “전류만 모으던 부품이 스스로 촉매로” GIST, 공정 교체 없이 차세대 연료전지 성능·수명 다 잡았다",
-     "d": "2026-10-15",
-     "u": "https://env1.gist.ac.kr/prog/bbsArticle/BBSMSTR_000000000401/B000000103726Wb6lB2u/view.do"
-    },
-    {
-     "t": "[문승현 교수] “생성형 AI 시대, 인간은 무엇으로 차별화될 것인가” GIST 문승현 前 총장, 『인텔리전스 파워』 출간",
-     "d": "2026-10-15",
-     "u": "https://env1.gist.ac.kr/prog/bbsArticle/BBSMSTR_000000000401/B000000103724Zo6wG6j/view.do"
     }
    ],
-   "latest": "2026-11-03",
+   "latest": "2026-12-01",
    "found": 22
   },
   {
@@ -746,7 +746,7 @@
    "g": "연구소·센터",
    "c": "",
    "h": "https://apri.gist.ac.kr/index.php",
-   "ok": true,
+   "ok": false,
    "items": [
     {
      "t": "GIST, 스위스와 ‘차세대 양자통신 기술’ 개발 맞손-헤럴드경제",
@@ -775,7 +775,7 @@
     }
    ],
    "latest": "2026-11-25",
-   "found": 18
+   "err": "URLError"
   },
   {
    "id": "gaia",
