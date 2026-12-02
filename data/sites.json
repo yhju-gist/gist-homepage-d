@@ -1,7 +1,7 @@
 {
  "$description": "학과·연구소·센터 홈페이지 최근 글(제목·날짜·주소). scripts/sites_fetch.py 가 gist.yml 작업으로 1시간마다 갱신.",
- "checked": "2026-12-01T19:50+09:00",
- "tried": "2026-12-01T19:50+09:00",
+ "checked": "2026-12-02T17:57+09:00",
+ "tried": "2026-12-02T17:57+09:00",
  "sites": [
   {
    "id": "ai",
@@ -137,7 +137,7 @@
    "g": "학과",
    "c": "AI대학",
    "h": "https://aix.gist.ac.kr/",
-   "ok": false,
+   "ok": true,
    "items": [
     {
      "t": "[AI정책전략대학원] 2027년 동계 인턴 모집 안내",
@@ -166,7 +166,7 @@
     }
    ],
    "latest": "2026-11-13",
-   "err": "URLError"
+   "found": 10
   },
   {
    "id": "physics",
@@ -176,6 +176,11 @@
    "h": "https://physics.gist.ac.kr/",
    "ok": true,
    "items": [
+    {
+     "t": "[신동빈 교수 연구실] 독일 막스플랑크 파트너그룹 (MPP) 선정",
+     "d": "2026-12-02",
+     "u": "https://physics.gist.ac.kr/news-events/research_highlights_news/%eb%82%a8%ec%b0%bd%ed%9d%ac-%ea%b5%90%ec%88%98%eb%8b%98-isuils-2025%ec%97%90%ec%84%9c-isuils-%eb%a9%94%eb%8b%ac-%ec%88%98%ec%83%81-2-2-3/"
+    },
     {
      "t": "[Colloquium] 2026.12.2.(Wed) / Prof.Byoung-moo Ann (KRISS) / Exploring the Mesoscopic World Through Circuit Quantum Elec",
      "d": "2026-11-27",
@@ -195,14 +200,9 @@
      "t": "[물리]2027년 동계 인턴 모집",
      "d": "2026-11-05",
      "u": "https://physics.gist.ac.kr/internship/%eb%ac%bc%eb%a6%ac2027%eb%85%84-%eb%8f%99%ea%b3%84-%ec%9d%b8%ed%84%b4-%eb%aa%a8%ec%a7%91/"
-    },
-    {
-     "t": "[Colloquium] 2026.11.11.(Wed) / Prof.Youngwook Kim(DGIST) / Interlayer corrlations and remote moiré modulation in large-",
-     "d": "2026-11-05",
-     "u": "https://physics.gist.ac.kr/news-events/colloquium_seminar/colloquium-2024-10-2-wed-prof-song-jin-dongkist-quantum-enabling-technology-all-quantum-or-non-quantum-technologies-and-supply-chain-issues-to-realize-quantum-information-technology-2-2-2-2-2-2-2-2-46/"
     }
    ],
-   "latest": "2026-11-27",
+   "latest": "2026-12-02",
    "found": 10
   },
   {
@@ -524,7 +524,7 @@
    "g": "교육·지원",
    "c": "",
    "h": "https://language.gist.ac.kr/",
-   "ok": true,
+   "ok": false,
    "items": [
     {
      "t": "[LEC Workshop] Statement of Purpose",
@@ -553,7 +553,7 @@
     }
    ],
    "latest": "2026-10-07",
-   "found": 16
+   "err": "HTTPError"
   },
   {
    "id": "giai",
@@ -746,7 +746,7 @@
    "g": "연구소·센터",
    "c": "",
    "h": "https://apri.gist.ac.kr/index.php",
-   "ok": false,
+   "ok": true,
    "items": [
     {
      "t": "GIST, 스위스와 ‘차세대 양자통신 기술’ 개발 맞손-헤럴드경제",
@@ -775,7 +775,7 @@
     }
    ],
    "latest": "2026-11-25",
-   "err": "URLError"
+   "found": 18
   },
   {
    "id": "gaia",

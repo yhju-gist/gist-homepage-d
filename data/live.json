@@ -9,6 +9,18 @@
  "notices": [
   {
    "k": "행사",
+   "t": "[수리과학과] 수리과학과 기념 박명규 교수 작품 제막식 개최 안내",
+   "d": "12.02.",
+   "u": "https://www.gist.ac.kr/kr/html/sub06/060101.html?mode=V&no=224913"
+  },
+  {
+   "k": "모집",
+   "t": "[창업진흥센터] 카카오 AI 돛 창업 캠프 참가자 모집(~12.13)",
+   "d": "12.02.",
+   "u": "https://www.gist.ac.kr/kr/html/sub06/060101.html?mode=V&no=224903"
+  },
+  {
+   "k": "행사",
    "t": "[반도체공학과] 특별 초청 강연(반도체와 사이버 위협 동향 및 대응 방안) 개최 안내(2026.12.1.(화) 16:30~)",
    "d": "11.27.",
    "u": "https://www.gist.ac.kr/kr/html/sub06/060101.html?mode=V&no=224854"
@@ -30,18 +42,6 @@
    "t": "[중앙기기연구소-첨단분석센터] 2026년 11월 교육 프로그램 안내 (Colloquium & Go Day)",
    "d": "11.16.",
    "u": "https://www.gist.ac.kr/kr/html/sub06/060101.html?mode=V&no=224709"
-  },
-  {
-   "k": "안내",
-   "t": "2026 기술연구 협력 투자유치(2026.12.15.(화) 9:30~13:30, 웨스틴 서울 파르나스)",
-   "d": "11.16.",
-   "u": "https://www.gist.ac.kr/kr/html/sub06/060101.html?mode=V&no=224692"
-  },
-  {
-   "k": "모집",
-   "t": "[창업진흥센터] 신규 입주 기업 모집 공고",
-   "d": "11.13.",
-   "u": "https://www.gist.ac.kr/kr/html/sub06/060101.html?mode=V&no=224683"
   }
  ],
  "events": [
@@ -148,8 +148,8 @@
    "u": "https://www.gist.ac.kr/en/html/sub06/060202.html?mode=V&no=224592"
   }
  ],
- "checked": "2026-12-01T19:50+09:00",
- "tried": "2026-12-01T19:50+09:00",
+ "checked": "2026-12-02T17:57+09:00",
+ "tried": "2026-12-02T17:57+09:00",
  "ok": {
   "notices": true,
   "events": true,
