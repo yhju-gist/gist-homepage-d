@@ -1,7 +1,7 @@
 {
  "$description": "학과·연구소·센터 홈페이지 최근 글(제목·날짜·주소). scripts/sites_fetch.py 가 gist.yml 작업으로 1시간마다 갱신.",
- "checked": "2026-12-02T17:57+09:00",
- "tried": "2026-12-02T17:57+09:00",
+ "checked": "2026-12-03T20:29+09:00",
+ "tried": "2026-12-03T20:29+09:00",
  "sites": [
   {
    "id": "ai",
@@ -66,6 +66,11 @@
    "ok": true,
    "items": [
     {
+     "t": "Designing Power Market Systems: From the Lab to the Real-World Energy Market &md..",
+     "d": "2026-12-02",
+     "u": "https://eecs.gist.ac.kr/board/board.php?bbsid=alumni_en&idx=31"
+    },
+    {
      "t": "GIST 교원 창업기업 ㈜오니온에이아이, 글로벌광주방송(GGN) 생방송에 AI 실시간 더빙·번역 기술 적용",
      "d": "2026-11-20",
      "u": "https://eecs.gist.ac.kr/board/board.php?bbsid=achievements_en&idx=118"
@@ -84,14 +89,9 @@
      "t": "Building Your Own Distinct Expertise Is the Starting Point for Interdisciplinary..",
      "d": "2026-11-12",
      "u": "https://eecs.gist.ac.kr/board/board.php?bbsid=alumni_en&idx=30"
-    },
-    {
-     "t": "[2027 Winter] Research Internship Program – EECS (Deadline: Friday, Decemb..",
-     "d": "2026-11-10",
-     "u": "https://eecs.gist.ac.kr/board/board.php?bbsid=notice_en&idx=76"
     }
    ],
-   "latest": "2026-11-20",
+   "latest": "2026-12-02",
    "found": 10
   },
   {
@@ -177,6 +177,11 @@
    "ok": true,
    "items": [
     {
+     "t": "[Colloquium] 2026.12.9.(Wed) / Prof.Changyong Song (POSTECH) / 미지의 시공간을 밝히는 엑스선: 깨어진 평형, 물질의 초고속 변화를 추적하다",
+     "d": "2026-12-03",
+     "u": "https://physics.gist.ac.kr/news-events/colloquium_seminar/colloquium-2024-10-2-wed-prof-song-jin-dongkist-quantum-enabling-technology-all-quantum-or-non-quantum-technologies-and-supply-chain-issues-to-realize-quantum-information-technology-2-2-2-2-2-2-2-2-50/"
+    },
+    {
      "t": "[신동빈 교수 연구실] 독일 막스플랑크 파트너그룹 (MPP) 선정",
      "d": "2026-12-02",
      "u": "https://physics.gist.ac.kr/news-events/research_highlights_news/%eb%82%a8%ec%b0%bd%ed%9d%ac-%ea%b5%90%ec%88%98%eb%8b%98-isuils-2025%ec%97%90%ec%84%9c-isuils-%eb%a9%94%eb%8b%ac-%ec%88%98%ec%83%81-2-2-3/"
@@ -195,14 +200,9 @@
      "t": "[Colloquium] 2026.11.18.(Wed) / Prof.EunMi Choi (UNIST) / Terahertz Waves and the Future of Fusion Energy",
      "d": "2026-11-12",
      "u": "https://physics.gist.ac.kr/news-events/colloquium_seminar/colloquium-2024-10-2-wed-prof-song-jin-dongkist-quantum-enabling-technology-all-quantum-or-non-quantum-technologies-and-supply-chain-issues-to-realize-quantum-information-technology-2-2-2-2-2-2-2-2-48/"
-    },
-    {
-     "t": "[물리]2027년 동계 인턴 모집",
-     "d": "2026-11-05",
-     "u": "https://physics.gist.ac.kr/internship/%eb%ac%bc%eb%a6%ac2027%eb%85%84-%eb%8f%99%ea%b3%84-%ec%9d%b8%ed%84%b4-%eb%aa%a8%ec%a7%91/"
     }
    ],
-   "latest": "2026-12-02",
+   "latest": "2026-12-03",
    "found": 10
   },
   {
@@ -357,6 +357,11 @@
    "ok": true,
    "items": [
     {
+     "t": "[박영준 교수] 옥유성 학생, 가스 하이드레이트 연구로 '대학원생 우수논문상' 수상",
+     "d": "2026-12-03",
+     "u": "https://env1.gist.ac.kr/prog/bbsArticle/BBSMSTR_000000000401/B000000106224Uk0oU7p/view.do"
+    },
+    {
      "t": "이문규 박사 세미나 안내 (12.18.금 16:00, 삼성환경동 ACE109호) / Seminar by Dr. Mungyu Lee (Dec 18, 4 PM)",
      "d": "2026-12-01",
      "u": "https://env1.gist.ac.kr/prog/bbsArticle/BBSMSTR_000000000400/B000000106002Iq1fS8e/view.do"
@@ -375,14 +380,9 @@
      "t": "[박영준교수] GIST 성유경 학생, 이산화탄소 잡는 흡착제 오래 쓰는 원리 밝혀… 국제학회 우수상",
      "d": "2026-10-15",
      "u": "https://env1.gist.ac.kr/prog/bbsArticle/BBSMSTR_000000000401/B000000103734In8iE8g/view.do"
-    },
-    {
-     "t": "GIST 환경·에너지공학과, ‘AI+X‘ 융합인재 5인 국내·외 대학 교수로 잇따라 임용",
-     "d": "2026-10-15",
-     "u": "https://env1.gist.ac.kr/prog/bbsArticle/BBSMSTR_000000000401/B000000103727Jc5nZ4v/view.do"
     }
    ],
-   "latest": "2026-12-01",
+   "latest": "2026-12-03",
    "found": 22
   },
   {
@@ -746,7 +746,7 @@
    "g": "연구소·센터",
    "c": "",
    "h": "https://apri.gist.ac.kr/index.php",
-   "ok": true,
+   "ok": false,
    "items": [
     {
      "t": "GIST, 스위스와 ‘차세대 양자통신 기술’ 개발 맞손-헤럴드경제",
@@ -775,7 +775,7 @@
     }
    ],
    "latest": "2026-11-25",
-   "found": 18
+   "err": "URLError"
   },
   {
    "id": "gaia",

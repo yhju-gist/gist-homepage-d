@@ -8,6 +8,12 @@
  },
  "notices": [
   {
+   "k": "안내",
+   "t": "[앵커사업단] 청년예술가와 함께하는 에너지 리터러시&메이커톤(어린이·청소년 대상)",
+   "d": "12.02.",
+   "u": "https://www.gist.ac.kr/kr/html/sub06/060101.html?mode=V&no=224917"
+  },
+  {
    "k": "행사",
    "t": "[수리과학과] 수리과학과 기념 박명규 교수 작품 제막식 개최 안내",
    "d": "12.02.",
@@ -36,12 +42,6 @@
    "t": "[상담센터] 2026년 정신건강특강(\"불안한 게 병인가요?\") 실시 안내",
    "d": "11.24.",
    "u": "https://www.gist.ac.kr/kr/html/sub06/060101.html?mode=V&no=224808"
-  },
-  {
-   "k": "행사",
-   "t": "[중앙기기연구소-첨단분석센터] 2026년 11월 교육 프로그램 안내 (Colloquium & Go Day)",
-   "d": "11.16.",
-   "u": "https://www.gist.ac.kr/kr/html/sub06/060101.html?mode=V&no=224709"
   }
  ],
  "events": [
@@ -80,6 +80,12 @@
  ],
  "news": [
   {
+   "t": "GIST, 24년째 과학의 꿈 선물… 전남광주 4개 초등학교에 과학도서 기증",
+   "d": "2026.12.03.",
+   "s": "광주과학기술원(GIST·지스트, 총장 임기철)은 12월 3일(목) 나주초등학교 도서관에서 전남광주 지역 초등학교를 위한 과학 도서 기증식을 개최했다고 밝혔다....",
+   "u": "https://www.gist.ac.kr/kr/html/sub07/070103.html?mode=V&no=224929"
+  },
+  {
    "t": "[인사] 광주과학기술원(GIST·지스트)",
    "d": "2026.12.01.",
    "s": "□ 보직 ▲대외부총장 겸 GIST아카데미 원장 박지용 ▲대외협력처장 직무대행 겸 GIST아카데미 책임교수(기술경영) 직무대행 공득조 2026. 12. 1.부...",
@@ -108,15 +114,14 @@
    "d": "2026.11.26.",
    "s": "광주과학기술원(GIST·지스트, 총장 임기철)은 GIST 학생 3명이 11월 6일(금)부터 7일(토)까지 대구에서 열린 ‘제5회 달빛동맹 청년 이노베이터 챌린지’에 참가해 대구·광주 지역 대학생들과 함께 지역 상권 활성화를 위한 창업 아이디어를 발굴했다고 밝혔다....",
    "u": "https://www.gist.ac.kr/kr/html/sub07/070103.html?mode=V&no=224833"
-  },
-  {
-   "t": "GIST, 장애인·노인 자립생활 돕는 보조기기 실용화 연구성과 발표",
-   "d": "2026.11.26.",
-   "s": "광주과학기술원(GIST·지스트, 총장 임기철)은 전주대학교와 공동으로 11월 24일(화)부터 25일(수)까지 이틀간 전북 고창 웰파크호텔에서 장애인과 노인의 자립생활을 돕기 위한 보조기기 개발 성과를 공유하는 ‘지역기반 보조기기 R&SD(Research and Solution Devel",
-   "u": "https://www.gist.ac.kr/kr/html/sub07/070103.html?mode=V&no=224832"
   }
  ],
  "en_news": [
+  {
+   "t": "GIST and Toyota Research Institute of North America develop high-efficiency cooling plate design technology",
+   "d": "2026.12.03.",
+   "u": "https://www.gist.ac.kr/en/html/sub06/060202.html?mode=V&no=224930"
+  },
   {
    "t": "\"Letting lithium through while blocking magnesium\" GIST and Keimyung University develop membrane to selectively extract lithium from brine",
    "d": "2026.11.30.",
@@ -141,15 +146,10 @@
    "t": "GIST and Sungkyunkwan University develop ‘Patch-type injectable hydrogel’ for direct drug delivery to hearts damaged by myocardial infarction",
    "d": "2026.11.10.",
    "u": "https://www.gist.ac.kr/en/html/sub06/060202.html?mode=V&no=224642"
-  },
-  {
-   "t": "“Ultra-precise reconstruction of light information using a single sensor” Joint research team from GIST, DGIST, and Kyungpook National University develops multidimensional spectral input and reconstruction technology",
-   "d": "2026.11.05.",
-   "u": "https://www.gist.ac.kr/en/html/sub06/060202.html?mode=V&no=224592"
   }
  ],
- "checked": "2026-12-02T17:57+09:00",
- "tried": "2026-12-02T17:57+09:00",
+ "checked": "2026-12-03T20:28+09:00",
+ "tried": "2026-12-03T20:28+09:00",
  "ok": {
   "notices": true,
   "events": true,
