@@ -1,9 +1,9 @@
 {
- "checked": "2026-12-02T13:57+09:00",
+ "checked": "2026-12-03T13:51+09:00",
  "src": {
   "yt": {
    "ok": true,
-   "at": "2026-12-02T13:57+09:00",
+   "at": "2026-12-03T13:51+09:00",
    "n": 12
   },
   "ig": {
@@ -18,6 +18,14 @@
   }
  },
  "items": [
+  {
+   "p": "yt",
+   "id": "boFFg6-lsV4",
+   "t": "🌿GIST 기숙사는 어떻게 생겼을까? | 입학 전 필수 시청✨ | 🏡GIST 기숙사 투어 | GIST 기숙사 구석구석 미리보기",
+   "u": "https://www.youtube.com/watch?v=boFFg6-lsV4",
+   "img": "https://i.ytimg.com/vi/boFFg6-lsV4/hqdefault.jpg",
+   "at": "2026-12-02T17:15:05+09:00"
+  },
   {
    "p": "yt",
    "id": "deg4WRZh4Ys",
@@ -105,14 +113,6 @@
    "u": "https://www.youtube.com/watch?v=dz2TRiqef2k",
    "img": "https://i.ytimg.com/vi/dz2TRiqef2k/hqdefault.jpg",
    "at": "2026-10-21T17:15:21+09:00"
-  },
-  {
-   "p": "yt",
-   "id": "arUQ8rLUkSA",
-   "t": "[광주MBC 라디오칼럼] 유치와 영구치가 준 교훈",
-   "u": "https://www.youtube.com/watch?v=arUQ8rLUkSA",
-   "img": "https://i.ytimg.com/vi/arUQ8rLUkSA/hqdefault.jpg",
-   "at": "2026-10-21T11:08:17+09:00"
   },
   {
    "p": "ig",
