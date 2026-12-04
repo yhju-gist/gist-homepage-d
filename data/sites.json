@@ -1,7 +1,7 @@
 {
  "$description": "학과·연구소·센터 홈페이지 최근 글(제목·날짜·주소). scripts/sites_fetch.py 가 gist.yml 작업으로 1시간마다 갱신.",
- "checked": "2026-12-03T20:29+09:00",
- "tried": "2026-12-03T20:29+09:00",
+ "checked": "2026-12-04T16:52+09:00",
+ "tried": "2026-12-04T16:52+09:00",
  "sites": [
   {
    "id": "ai",
@@ -746,7 +746,7 @@
    "g": "연구소·센터",
    "c": "",
    "h": "https://apri.gist.ac.kr/index.php",
-   "ok": false,
+   "ok": true,
    "items": [
     {
      "t": "GIST, 스위스와 ‘차세대 양자통신 기술’ 개발 맞손-헤럴드경제",
@@ -775,7 +775,7 @@
     }
    ],
    "latest": "2026-11-25",
-   "err": "URLError"
+   "found": 18
   },
   {
    "id": "gaia",
