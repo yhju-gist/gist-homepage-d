@@ -1,7 +1,7 @@
 {
  "$description": "학과·연구소·센터 홈페이지 최근 글(제목·날짜·주소). scripts/sites_fetch.py 가 gist.yml 작업으로 1시간마다 갱신.",
- "checked": "2026-12-04T16:52+09:00",
- "tried": "2026-12-05T08:53+09:00",
+ "checked": "2026-12-05T16:38+09:00",
+ "tried": "2026-12-05T16:38+09:00",
  "sites": [
   {
    "id": "ai",
@@ -9,7 +9,7 @@
    "g": "학과",
    "c": "AI대학",
    "h": "https://ai.gist.ac.kr/",
-   "ok": true,
+   "ok": false,
    "items": [
     {
      "t": "[안창욱 교수] GIST 안창욱 교수 연구팀, AI로 래퍼 김하온 랩 스타일 구현... SNS 영상 누적 조회 수 700만 회",
@@ -38,7 +38,7 @@
     }
    ],
    "latest": "2026-11-30",
-   "found": 5
+   "err": "URLError"
   },
   {
    "id": "ax",
@@ -46,7 +46,7 @@
    "g": "학과",
    "c": "AI대학",
    "h": "https://ax.gist.ac.kr/",
-   "ok": true,
+   "ok": false,
    "items": [
     {
      "t": "GIST AX학과 홈페이지 신규 오픈!",
@@ -55,7 +55,7 @@
     }
    ],
    "latest": "2026-10-07",
-   "found": 1
+   "err": "URLError"
   },
   {
    "id": "eecs",
@@ -100,7 +100,7 @@
    "g": "학과",
    "c": "AI대학",
    "h": "https://semi.gist.ac.kr/",
-   "ok": true,
+   "ok": false,
    "items": [
     {
      "t": "[특별강연] 반도체와 사이버 위협 동향 및 대응 방안(12/1, 16:30~)",
@@ -129,7 +129,7 @@
     }
    ],
    "latest": "2026-11-26",
-   "found": 6
+   "err": "URLError"
   },
   {
    "id": "aix",
