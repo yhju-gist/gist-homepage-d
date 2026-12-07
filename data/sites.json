@@ -1,7 +1,7 @@
 {
  "$description": "학과·연구소·센터 홈페이지 최근 글(제목·날짜·주소). scripts/sites_fetch.py 가 gist.yml 작업으로 1시간마다 갱신.",
- "checked": "2026-12-07T16:59+09:00",
- "tried": "2026-12-07T16:59+09:00",
+ "checked": "2026-12-08T06:49+09:00",
+ "tried": "2026-12-08T06:49+09:00",
  "sites": [
   {
    "id": "ai",
@@ -174,7 +174,7 @@
    "g": "학과",
    "c": "자연과학대학",
    "h": "https://physics.gist.ac.kr/",
-   "ok": false,
+   "ok": true,
    "items": [
     {
      "t": "[Colloquium] 2026.12.9.(Wed) / Prof.Changyong Song (POSTECH) / 미지의 시공간을 밝히는 엑스선: 깨어진 평형, 물질의 초고속 변화를 추적하다",
@@ -187,7 +187,7 @@
      "u": "https://physics.gist.ac.kr/news-events/research_highlights_news/%eb%82%a8%ec%b0%bd%ed%9d%ac-%ea%b5%90%ec%88%98%eb%8b%98-isuils-2025%ec%97%90%ec%84%9c-isuils-%eb%a9%94%eb%8b%ac-%ec%88%98%ec%83%81-2-2-3/"
     },
     {
-     "t": "[Colloquium] 2026.12.2.(Wed) / Prof.Byoung-moo Ann (KRISS) / Exploring the Mesoscopic World Through Circuit Quantum Elec",
+     "t": "[Colloquium] 2026.12.2.(Wed) / Dr.Byoung-moo Ann (KRISS) / Exploring the Mesoscopic World Through Circuit Quantum Electr",
      "d": "2026-11-27",
      "u": "https://physics.gist.ac.kr/news-events/colloquium_seminar/colloquium-2024-10-2-wed-prof-song-jin-dongkist-quantum-enabling-technology-all-quantum-or-non-quantum-technologies-and-supply-chain-issues-to-realize-quantum-information-technology-2-2-2-2-2-2-2-2-49/"
     },
@@ -203,7 +203,7 @@
     }
    ],
    "latest": "2026-12-03",
-   "err": "URLError"
+   "found": 10
   },
   {
    "id": "chem",
