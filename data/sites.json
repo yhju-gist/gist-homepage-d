@@ -1,7 +1,7 @@
 {
  "$description": "학과·연구소·센터 홈페이지 최근 글(제목·날짜·주소). scripts/sites_fetch.py 가 gist.yml 작업으로 1시간마다 갱신.",
- "checked": "2026-12-06T02:10+09:00",
- "tried": "2026-12-07T08:19+09:00",
+ "checked": "2026-12-07T16:59+09:00",
+ "tried": "2026-12-07T16:59+09:00",
  "sites": [
   {
    "id": "ai",
@@ -174,7 +174,7 @@
    "g": "학과",
    "c": "자연과학대학",
    "h": "https://physics.gist.ac.kr/",
-   "ok": true,
+   "ok": false,
    "items": [
     {
      "t": "[Colloquium] 2026.12.9.(Wed) / Prof.Changyong Song (POSTECH) / 미지의 시공간을 밝히는 엑스선: 깨어진 평형, 물질의 초고속 변화를 추적하다",
@@ -203,7 +203,7 @@
     }
    ],
    "latest": "2026-12-03",
-   "found": 10
+   "err": "URLError"
   },
   {
    "id": "chem",
@@ -283,6 +283,11 @@
    "ok": true,
    "items": [
     {
+     "t": "[대학원] 2026학년도 2학기 박사과정 전공자격시험(Qualifying Exam-Oral)공고 (Ph.D. Major Qualification(DQE) - Oral Test)",
+     "d": "2026-12-07",
+     "u": "https://mse.gist.ac.kr/prog/bbsArticle/BBSMSTR_000000000300/B000000106341Rs4fJ1q/view.do"
+    },
+    {
      "t": "2027 상반기 박사학위논문심사일정 공고(11.26.기준)",
      "d": "2026-11-26",
      "u": "https://mse.gist.ac.kr/prog/bbsArticle/BBSMSTR_000000000300/B000000104242Ex9vM3d/view.do"
@@ -301,14 +306,9 @@
      "t": "[행사] 2026 신소재 오픈데이(2026.11.6.(금), 16:00~20:00)",
      "d": "2026-10-21",
      "u": "https://mse.gist.ac.kr/prog/bbsArticle/BBSMSTR_000000000300/B000000103862Ep1hM8p/view.do"
-    },
-    {
-     "t": "[GIST 공과대학] 마음챙김 원예 프로그램 「식물 하나 입양하실래요?」 참가 신청 안내",
-     "d": "2026-10-16",
-     "u": "https://mse.gist.ac.kr/prog/bbsArticle/BBSMSTR_000000000300/B000000103761Us4aO0g/view.do"
     }
    ],
-   "latest": "2026-11-26",
+   "latest": "2026-12-07",
    "found": 22
   },
   {
