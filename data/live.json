@@ -8,6 +8,18 @@
  },
  "notices": [
   {
+   "k": "모집",
+   "t": "[GIST반도체설계아카데미] GIST-Arm School 반도체설계아카데미 수강 신청 안내",
+   "d": "12.08.",
+   "u": "https://www.gist.ac.kr/kr/html/sub06/060101.html?mode=V&no=224965"
+  },
+  {
+   "k": "안내",
+   "t": "[중요·필독 / Important] 기존 LMS 서비스 전환 및 신규 LXP 이용 안내(겨울학기부터 적용) / Transition to the New LXP (Effective from the Winter Semester)",
+   "d": "12.08.",
+   "u": "https://www.gist.ac.kr/kr/html/sub06/060101.html?mode=V&no=224964"
+  },
+  {
    "k": "안내",
    "t": "[앵커사업단] 청년예술가와 함께하는 에너지 리터러시&메이커톤(어린이·청소년 대상)",
    "d": "12.02.",
@@ -30,18 +42,6 @@
    "t": "[반도체공학과] 특별 초청 강연(반도체와 사이버 위협 동향 및 대응 방안) 개최 안내(2026.12.1.(화) 16:30~)",
    "d": "11.27.",
    "u": "https://www.gist.ac.kr/kr/html/sub06/060101.html?mode=V&no=224854"
-  },
-  {
-   "k": "행사",
-   "t": "[연구처] 제3회 GIST-고려대 공동 심포지엄 개최 안내",
-   "d": "11.26.",
-   "u": "https://www.gist.ac.kr/kr/html/sub06/060101.html?mode=V&no=224835"
-  },
-  {
-   "k": "행사",
-   "t": "[상담센터] 2026년 정신건강특강(\"불안한 게 병인가요?\") 실시 안내",
-   "d": "11.24.",
-   "u": "https://www.gist.ac.kr/kr/html/sub06/060101.html?mode=V&no=224808"
   }
  ],
  "events": [
@@ -148,8 +148,8 @@
    "u": "https://www.gist.ac.kr/en/html/sub06/060202.html?mode=V&no=224642"
   }
  ],
- "checked": "2026-12-07T16:59+09:00",
- "tried": "2026-12-08T06:49+09:00",
+ "checked": "2026-12-08T16:40+09:00",
+ "tried": "2026-12-08T16:40+09:00",
  "ok": {
   "notices": true,
   "events": true,
