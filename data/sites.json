@@ -1,7 +1,7 @@
 {
  "$description": "학과·연구소·센터 홈페이지 최근 글(제목·날짜·주소). scripts/sites_fetch.py 가 gist.yml 작업으로 1시간마다 갱신.",
- "checked": "2026-12-08T16:40+09:00",
- "tried": "2026-12-09T05:22+09:00",
+ "checked": "2026-12-09T14:40+09:00",
+ "tried": "2026-12-09T14:40+09:00",
  "sites": [
   {
    "id": "ai",
@@ -394,6 +394,11 @@
    "ok": true,
    "items": [
     {
+     "t": "GIST 남정석 교수, 2026년 신선호한국세포주학술상 수상",
+     "d": "2026-12-09",
+     "u": "https://life.gist.ac.kr/prog/bbsArticle/BBSMSTR_000000008106/view.do?nttId=B000000106382Mv9pG0p"
+    },
+    {
      "t": "2027 생명과학과 동계 연구인턴십 안내",
      "d": "2026-11-06",
      "u": "https://life.gist.ac.kr/prog/bbsArticle/BBSMSTR_000000008106/view.do?nttId=B000000104385Mr1bR8h"
@@ -409,17 +414,12 @@
      "u": "https://life.gist.ac.kr/prog/bbsArticle/BBSMSTR_000000008106/view.do?nttId=B000000102168Cz2fW2t"
     },
     {
-     "t": "[김용철 교수 공동연구팀] GIST-케이메디허브, 국가신약개발사업 과제 선정… 암세포 면역 회피 차단하는 먹는 항암제 개발 나서",
-     "d": "2026-06-29",
-     "u": "https://life.gist.ac.kr/prog/bbsArticle/BBSMSTR_000000008106/view.do?nttId=B000000101309Nv0uV8g"
-    },
-    {
      "t": "2027년 동계 연구 인턴십",
      "d": "",
      "u": "https://life.gist.ac.kr/prog/bbsArticle/BBSMSTR_000000008106/view.do?nttId=B000000104385Mr1bR8h"
     }
    ],
-   "latest": "2026-11-06",
+   "latest": "2026-12-09",
    "found": 11
   },
   {
