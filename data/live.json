@@ -9,7 +9,7 @@
  "notices": [
   {
    "k": "모집",
-   "t": "[GIST반도체설계아카데미] GIST-Arm School 반도체설계아카데미 수강 신청 안내",
+   "t": "[GIST반도체설계아카데미] GIST-Arm School 반도체설계아카데미 수강신청 및 수요조사 안내",
    "d": "12.08.",
    "u": "https://www.gist.ac.kr/kr/html/sub06/060101.html?mode=V&no=224965"
   },
@@ -148,8 +148,8 @@
    "u": "https://www.gist.ac.kr/en/html/sub06/060202.html?mode=V&no=224642"
   }
  ],
- "checked": "2026-12-08T16:40+09:00",
- "tried": "2026-12-09T14:40+09:00",
+ "checked": "2026-12-10T05:48+09:00",
+ "tried": "2026-12-10T05:48+09:00",
  "ok": {
   "notices": true,
   "events": true,
