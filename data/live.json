@@ -8,6 +8,12 @@
  },
  "notices": [
   {
+   "k": "안내",
+   "t": "[인권센터] 매월 11일은 GIST '상호존중의 날' 입니다.[Center for Human Rights] The 11th of Every Month is ‘Mutual Respect Day.’",
+   "d": "12.11.",
+   "u": "https://www.gist.ac.kr/kr/html/sub06/060101.html?mode=V&no=224988"
+  },
+  {
    "k": "모집",
    "t": "[GIST반도체설계아카데미] GIST-Arm School 반도체설계아카데미 수강신청 및 수요조사 안내",
    "d": "12.08.",
@@ -36,20 +42,9 @@
    "t": "[창업진흥센터] 카카오 AI 돛 창업 캠프 참가자 모집(~12.13)",
    "d": "12.02.",
    "u": "https://www.gist.ac.kr/kr/html/sub06/060101.html?mode=V&no=224903"
-  },
-  {
-   "k": "행사",
-   "t": "[반도체공학과] 특별 초청 강연(반도체와 사이버 위협 동향 및 대응 방안) 개최 안내(2026.12.1.(화) 16:30~)",
-   "d": "11.27.",
-   "u": "https://www.gist.ac.kr/kr/html/sub06/060101.html?mode=V&no=224854"
   }
  ],
  "events": [
-  {
-   "d": "12.10",
-   "w": "THU",
-   "t": "학사과정 전공 선언 및 변경 마감"
-  },
   {
    "d": "12.14",
    "w": "MON",
@@ -76,6 +71,12 @@
    "d": "12.28",
    "w": "MON",
    "t": "겨울학기 개강"
+  },
+  {
+   "d": "12.28",
+   "w": "MON",
+   "t": "겨울학기 수강신청 변경",
+   "e": "12.31"
   }
  ],
  "news": [
@@ -148,8 +149,8 @@
    "u": "https://www.gist.ac.kr/en/html/sub06/060202.html?mode=V&no=224642"
   }
  ],
- "checked": "2026-12-10T18:31+09:00",
- "tried": "2026-12-10T18:31+09:00",
+ "checked": "2026-12-11T12:22+09:00",
+ "tried": "2026-12-11T12:22+09:00",
  "ok": {
   "notices": true,
   "events": true,
