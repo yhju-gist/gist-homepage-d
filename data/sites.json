@@ -1,7 +1,7 @@
 {
  "$description": "학과·연구소·센터 홈페이지 최근 글(제목·날짜·주소). scripts/sites_fetch.py 가 gist.yml 작업으로 1시간마다 갱신.",
- "checked": "2026-12-16T10:06+09:00",
- "tried": "2026-12-16T10:06+09:00",
+ "checked": "2026-12-16T21:20+09:00",
+ "tried": "2026-12-16T21:20+09:00",
  "sites": [
   {
    "id": "ai",
@@ -137,7 +137,7 @@
    "g": "학과",
    "c": "AI대학",
    "h": "https://aix.gist.ac.kr/",
-   "ok": false,
+   "ok": true,
    "items": [
     {
      "t": "[AI정책전략대학원] 2027년 동계 인턴 모집 안내",
@@ -166,7 +166,7 @@
     }
    ],
    "latest": "2026-11-13",
-   "err": "URLError"
+   "found": 10
   },
   {
    "id": "physics",
@@ -320,6 +320,21 @@
    "ok": true,
    "items": [
     {
+     "t": "엄준호 박사과정생(지도교수 지솔근) 대한기계학회 2026년 동계학술대회 최우수 논문상 수상",
+     "d": "2026-12-16",
+     "u": "https://me.gist.ac.kr/prog/bbsArticle/BBSMSTR_000000012172/B000000106559Zu3hW8o/view.do"
+    },
+    {
+     "t": "김정현 석사과정생(지도교수 김태성) AFORE 2026 (15th Asia-Pacific Forum on Renewable Energy) 우수발표상 수상",
+     "d": "2026-12-16",
+     "u": "https://me.gist.ac.kr/prog/bbsArticle/BBSMSTR_000000012172/B000000106554Hq2aM8b/view.do"
+    },
+    {
+     "t": "이재욱 교수 연구팀, GIST-美 토요타 북미연구소, 고효율 냉각판 설계 기술 개발",
+     "d": "2026-12-16",
+     "u": "https://me.gist.ac.kr/prog/bbsArticle/BBSMSTR_000000012172/B000000106551Ox8aW4s/view.do"
+    },
+    {
      "t": "이수현, 이상윤, 류연주 석사과정생(지도교수 김태성) 한국풍력에너지학회 추계학술대회 우수발표상 수상",
      "d": "2026-11-16",
      "u": "https://me.gist.ac.kr/prog/bbsArticle/BBSMSTR_000000012172/B000000104841Ij3kT1y/view.do"
@@ -328,24 +343,9 @@
      "t": "오현석 교수 대한기계학회 김윤영AI교육혁신상 수상",
      "d": "2026-11-16",
      "u": "https://me.gist.ac.kr/prog/bbsArticle/BBSMSTR_000000012172/B000000104840Bz8cP2o/view.do"
-    },
-    {
-     "t": "심광선 졸업생(지도교수 최성임) 한국전산유체공학회 추계학술대회 우수발표논문상 수상",
-     "d": "2026-11-10",
-     "u": "https://me.gist.ac.kr/prog/bbsArticle/BBSMSTR_000000012172/B000000104611Cb5eN3x/view.do"
-    },
-    {
-     "t": "GIST, 풍력 연구 분야 국내 최초 ‘호라이즌 유럽’ 과제 선정 혹한기 얼어붙는 풍력발전기 난제 해결 나서",
-     "d": "2026-11-10",
-     "u": "https://me.gist.ac.kr/prog/bbsArticle/BBSMSTR_000000012172/B000000104607Dj1rQ5z/view.do"
-    },
-    {
-     "t": "오현석 교수 기계의날 기념 산업통상부장관 표창 수상",
-     "d": "2026-11-10",
-     "u": "https://me.gist.ac.kr/prog/bbsArticle/BBSMSTR_000000012172/B000000104575Ye0bU6e/view.do"
     }
    ],
-   "latest": "2026-11-16",
+   "latest": "2026-12-16",
    "found": 17
   },
   {
