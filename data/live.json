@@ -8,6 +8,12 @@
  },
  "notices": [
   {
+   "k": "안내",
+   "t": "멋은 마음에도 있습니다 ! GIST Winter, One-Day Tea House",
+   "d": "12.17.",
+   "u": "https://www.gist.ac.kr/kr/html/sub06/060101.html?mode=V&no=225058"
+  },
+  {
    "k": "행사",
    "t": "[수리과학과] GIST-LFANT 및 KIAS-LFANT 2027 강연 안내 및 사전등록 안내",
    "d": "12.16.",
@@ -36,12 +42,6 @@
    "t": "[인권센터] 매월 11일은 GIST '상호존중의 날' 입니다.[Center for Human Rights] The 11th of Every Month is ‘Mutual Respect Day.’",
    "d": "12.11.",
    "u": "https://www.gist.ac.kr/kr/html/sub06/060101.html?mode=V&no=224988"
-  },
-  {
-   "k": "모집",
-   "t": "[GIST반도체설계아카데미] GIST-Arm School 반도체설계아카데미 수강신청 및 수요조사 안내",
-   "d": "12.08.",
-   "u": "https://www.gist.ac.kr/kr/html/sub06/060101.html?mode=V&no=224965"
   }
  ],
  "events": [
@@ -150,8 +150,8 @@
    "u": "https://www.gist.ac.kr/en/html/sub06/060202.html?mode=V&no=224678"
   }
  ],
- "checked": "2026-12-17T11:21+09:00",
- "tried": "2026-12-17T11:21+09:00",
+ "checked": "2026-12-17T18:43+09:00",
+ "tried": "2026-12-17T18:43+09:00",
  "ok": {
   "notices": true,
   "events": true,
