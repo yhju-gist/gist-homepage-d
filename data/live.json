@@ -151,11 +151,11 @@
   }
  ],
  "checked": "2026-12-17T18:43+09:00",
- "tried": "2026-12-18T09:36+09:00",
+ "tried": "2026-12-18T15:32+09:00",
  "ok": {
   "notices": true,
-  "events": false,
-  "news": false,
+  "events": true,
+  "news": true,
   "en_news": true
  }
 }
