@@ -1,7 +1,7 @@
 {
  "$description": "학과·연구소·센터 홈페이지 최근 글(제목·날짜·주소). scripts/sites_fetch.py 가 gist.yml 작업으로 1시간마다 갱신.",
- "checked": "2026-12-19T03:51+09:00",
- "tried": "2026-12-21T07:19+09:00",
+ "checked": "2026-12-21T11:00+09:00",
+ "tried": "2026-12-21T11:00+09:00",
  "sites": [
   {
    "id": "ai",
@@ -791,11 +791,6 @@
      "u": "https://gaia.gist.ac.kr/hm/board/notice/list"
     },
     {
-     "t": "중앙기기연구소 출입등록 카드 반납 (Super User)",
-     "d": "2026-01-21",
-     "u": "https://gaia.gist.ac.kr/hm/board/notice/list"
-    },
-    {
      "t": "중앙기기연구소 출입등록 안내",
      "d": "2026-01-20",
      "u": "https://gaia.gist.ac.kr/hm/board/notice/list"
@@ -809,10 +804,15 @@
      "t": "중앙기기연구소 사업자등록증&통장사본",
      "d": "2025-02-24",
      "u": "https://gaia.gist.ac.kr/hm/board/notice/list"
+    },
+    {
+     "t": "[중요!] 내부이용자 시험분석료 납부 관련 안내",
+     "d": "2025-01-02",
+     "u": "https://gaia.gist.ac.kr/hm/board/notice/list"
     }
    ],
    "latest": "2026-11-20",
-   "found": 17
+   "found": 16
   },
   {
    "id": "larc",
