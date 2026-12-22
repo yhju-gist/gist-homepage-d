@@ -1,7 +1,7 @@
 {
  "$description": "학과·연구소·센터 홈페이지 최근 글(제목·날짜·주소). scripts/sites_fetch.py 가 gist.yml 작업으로 1시간마다 갱신.",
- "checked": "2026-12-21T11:00+09:00",
- "tried": "2026-12-22T17:50+09:00",
+ "checked": "2026-12-23T01:42+09:00",
+ "tried": "2026-12-23T01:42+09:00",
  "sites": [
   {
    "id": "ai",
@@ -214,6 +214,16 @@
    "ok": true,
    "items": [
     {
+     "t": "GIST, IBS 3개 연구단 공동 학술행사 개최... 국내외 양자과학 연구자 한자리에",
+     "d": "2026-12-22",
+     "u": "https://chem.gist.ac.kr/prog/bbsArticle/BBSMSTR_000000000733/view.do?nttId=B000000106646Yw2xD9v"
+    },
+    {
+     "t": "GIST, 인권친화 연구실 인증 3년 성과 한자리에... 존중과 소통의 연구문화 확산: 2024년 대상 ‘나노표면화학 연구실’(임현섭 교수)",
+     "d": "2026-12-22",
+     "u": "https://chem.gist.ac.kr/prog/bbsArticle/BBSMSTR_000000000733/view.do?nttId=B000000106645Oi4pS8j"
+    },
+    {
      "t": "“눈으로는 구별하기 어려운 정보, 빛으로 새기고 읽는다” GIST, 빛의 회전 방향만으로 유기 소재의 구조 제어… 정보 기록·판독 기술 개발",
      "d": "2026-11-04",
      "u": "https://chem.gist.ac.kr/prog/bbsArticle/BBSMSTR_000000000733/view.do?nttId=B000000104279Tz9fN9l"
@@ -222,19 +232,9 @@
      "t": "GIST, IBS 양자변환 연구단’ 日 RIKEN에 글로벌 파트너랩 출범",
      "d": "2026-11-04",
      "u": "https://chem.gist.ac.kr/prog/bbsArticle/BBSMSTR_000000000733/view.do?nttId=B000000104274Zj8bD7g"
-    },
-    {
-     "t": "“전기차 넘어 ‘배터리의 다음 시장’은 어디?” GIST, 배터리X전남·광주 2026 개최 (GIST 화학과 김형진 초빙석학)",
-     "d": "2026-09-10",
-     "u": "https://chem.gist.ac.kr/prog/bbsArticle/BBSMSTR_000000000733/view.do?nttId=B000000102852Oj7jZ6i"
-    },
-    {
-     "t": "‘빛의 도시’ 광주에서 만난 화학·물리·생명과학… GIST, IBS 광과학 연구클러스터 첫 공동 심포지엄",
-     "d": "2026-09-10",
-     "u": "https://chem.gist.ac.kr/prog/bbsArticle/BBSMSTR_000000000733/view.do?nttId=B000000102851Ay4lQ4l"
     }
    ],
-   "latest": "2026-11-04",
+   "latest": "2026-12-22",
    "found": 4
   },
   {
@@ -783,7 +783,7 @@
    "g": "연구소·센터",
    "c": "",
    "h": "https://gaia.gist.ac.kr/",
-   "ok": true,
+   "ok": false,
    "items": [
     {
      "t": "외부이용자 시험분석료 납부 안내",
@@ -812,7 +812,7 @@
     }
    ],
    "latest": "2026-11-20",
-   "found": 16
+   "err": "URLError"
   },
   {
    "id": "larc",
