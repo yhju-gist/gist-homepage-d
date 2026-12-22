@@ -1,7 +1,7 @@
 {
  "$description": "학과·연구소·센터 홈페이지 최근 글(제목·날짜·주소). scripts/sites_fetch.py 가 gist.yml 작업으로 1시간마다 갱신.",
- "checked": "2026-12-23T01:42+09:00",
- "tried": "2026-12-23T01:42+09:00",
+ "checked": "2026-12-23T06:56+09:00",
+ "tried": "2026-12-23T06:56+09:00",
  "sites": [
   {
    "id": "ai",
@@ -783,7 +783,7 @@
    "g": "연구소·센터",
    "c": "",
    "h": "https://gaia.gist.ac.kr/",
-   "ok": false,
+   "ok": true,
    "items": [
     {
      "t": "외부이용자 시험분석료 납부 안내",
@@ -812,7 +812,7 @@
     }
    ],
    "latest": "2026-11-20",
-   "err": "URLError"
+   "found": 16
   },
   {
    "id": "larc",
