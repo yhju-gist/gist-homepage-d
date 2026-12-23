@@ -1,7 +1,7 @@
 {
  "$description": "학과·연구소·센터 홈페이지 최근 글(제목·날짜·주소). scripts/sites_fetch.py 가 gist.yml 작업으로 1시간마다 갱신.",
- "checked": "2026-12-23T06:56+09:00",
- "tried": "2026-12-23T06:56+09:00",
+ "checked": "2026-12-23T18:53+09:00",
+ "tried": "2026-12-23T18:53+09:00",
  "sites": [
   {
    "id": "ai",
@@ -174,7 +174,7 @@
    "g": "학과",
    "c": "자연과학대학",
    "h": "https://physics.gist.ac.kr/",
-   "ok": true,
+   "ok": false,
    "items": [
     {
      "t": "[Colloquium] 2026.12.9.(Wed) / Prof.Changyong Song (POSTECH) / 미지의 시공간을 밝히는 엑스선: 깨어진 평형, 물질의 초고속 변화를 추적하다",
@@ -203,7 +203,7 @@
     }
    ],
    "latest": "2026-12-03",
-   "found": 10
+   "err": "URLError"
   },
   {
    "id": "chem",
@@ -490,6 +490,11 @@
    "ok": true,
    "items": [
     {
+     "t": "[학사] 인문사회과학부(도전탐색과정) 자퇴 신청 절차 안내",
+     "d": "2026-12-23",
+     "u": "https://las.gist.ac.kr/prog/bbsArticle/BBSMSTR_000000012060/B000000106676Kh2lJ0l/view.do"
+    },
+    {
      "t": "[인문사회과학부 세미나] 기계는 '반복'할 수 있는가: 몸 없이 지행(知行)을 계산하는 기계, 아픈 몸으로 성정(性情)을 수행하는 인간(12.1.)",
      "d": "2026-11-24",
      "u": "https://las.gist.ac.kr/prog/bbsArticle/BBSMSTR_000000012060/B000000105408Ey1wW2q/view.do"
@@ -508,14 +513,9 @@
      "t": "[인문사회과학부 런치톡] 수(數)에 관한 인문학자와의 대화(11.12.)",
      "d": "2026-11-02",
      "u": "https://las.gist.ac.kr/prog/bbsArticle/BBSMSTR_000000012060/B000000104193Fy3vZ4l/view.do"
-    },
-    {
-     "t": "[인문사회과학부 공개특강] '좋은' 삶을 위한 철학: 소크라테스와 스토아 철학(10.31.)",
-     "d": "2026-10-22",
-     "u": "https://las.gist.ac.kr/prog/bbsArticle/BBSMSTR_000000012060/B000000103903Pr2dO5u/view.do"
     }
    ],
-   "latest": "2026-11-24",
+   "latest": "2026-12-23",
    "found": 6
   },
   {
